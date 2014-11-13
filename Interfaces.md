@@ -35,7 +35,7 @@
 > `boolean` **isOpen** <br>
 > `string` **version** <br>
 > `ScriptTarget` **languageVersion** <br>
-> [[<code>Map<string>|Interfaces#map]] **identifiers** <br>
+> [[<code>Map<string>|Interfaces#maptvalue]] **identifiers** <br>
 > ###### getLineAndCharacterFromPosition(`number` postion)
 > &nbsp; &nbsp; **returns** { <br>
 > &nbsp; &nbsp; &nbsp; &nbsp; `number` **line** <br>
