@@ -87,5 +87,7 @@
 > `string` **version** <br>
 > [[<code>ScriptTarget</code>|Interfaces#scripttarget]] **languageVersion** <br>
 > [[<code>Map&lt;string&gt;</code>|Interfaces#maptvalue]] **identifiers** <br>
-> **getLineAndCharacterFromPosition** ( `number` **postion** ) => { `number` **line**, `number` **character** } <br>
-> **getPositionFromLineAndCharacter** ( `number` **line**, `number` **character** ) : `number`
+> **getLineAndCharacterFromPosition** ( `number` **postion** ) <br>
+> &nbsp; &nbsp; &nbsp; &nbsp; **returns** { `number` **line**, `number` **character** } <br>
+> **getPositionFromLineAndCharacter** ( `number` **line**, `number` **character** ) <br>
+> &nbsp; &nbsp; &nbsp; &nbsp; **returns** `number`
