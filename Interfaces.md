@@ -11,10 +11,10 @@
 > [[<code>DiagnosticCategory</code>|]] **category**<br>
 > `number` **code** <br>
 
-#### Map\<TValue\>
+#### `Map<TValue>`
 
-> `TValue` _some\_key_ 
-> `TValue` _another\_key_ 
+> `TValue` _some\_key_ <br>
+> `TValue` _another\_key_ <br>
 > `TValue` . . . 
 
 &nbsp; &nbsp; Works just like an object where values are of type `TValue`
