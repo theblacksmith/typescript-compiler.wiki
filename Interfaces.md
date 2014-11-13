@@ -38,7 +38,7 @@
 
 &nbsp; &nbsp; Works just like an object where values are of type `TValue`
 
-#### `NodeFlags` enum {
+#### `NodeFlags` enum
 > `0x0001` **Export** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Declarations_<br>
 > `0x0002` **Ambient** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Declarations_ <br>
 > `0x0004` **QuestionMark** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Parameter/Property/Method_ <br>
@@ -51,7 +51,7 @@
 > `0x0200` **DeclarationFile** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Node is a .d.ts file_ <br>
 > `0x0073` **Modifier** = `Export | Ambient | Public | Private | Static` <br>
 
-#### Node
+#### `Node`
 
 > `number` **pos** <br>
 > `number` **end** <br>
@@ -91,3 +91,30 @@
 > &nbsp; &nbsp; &nbsp; &nbsp; **returns** { `number` **line**, `number` **character** } <br>
 > **getPositionFromLineAndCharacter** ( `number` **line**, `number` **character** ) <br>
 > &nbsp; &nbsp; &nbsp; &nbsp; **returns** `number`
+
+#### `SourceType` enum
+
+> `0` **File**<br>
+> `1` **String**
+
+#### `Source`
+
+> `SourceType` **type**<br>
+> `string` **filename?**<br>
+> `string` **contents?**
+
+#### `StringSource` class 
+
+> **implements:** [`Source`](#source)<br>
+> <br>
+> `SourceType` **type** = `SourceType.String`<br>
+> **constructor** ( `string` **contents**, `string` **filename?**)<br>
+> **resetCounter** ( ) <br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Resets the internal counter used to generate file names<br>
+
+#### `FileSource` class 
+
+> **implements:** [`Source`](#source)<br>
+> <br>
+> `SourceType` **type** = `SourceType.File`<br>
+> **constructor** ( `string` **filename** )
