@@ -4,12 +4,20 @@
 
 #### `Diagnostic`
 
-> `SourceFile` **file**<br>
+> [[<code>SourceFile</code>|Interfaces#sourcefile-interface]] **file**<br>
 > `number` **start**<br>
 > `number` **length** <br>
 > `string` **messageText** <br>
-> `DiagnosticCategory` **category**<br>
+> [[<code>DiagnosticCategory</code>|]] **category**<br>
 > `number` **code** <br>
+
+#### Map\<TValue\>
+
+> `TValue` _some\_key_ 
+> `TValue` _another\_key_ 
+> `TValue` . . . 
+
+&nbsp; &nbsp; Works just like an object where values are of type `TValue`
 
 #### `SourceFile` interface
 
@@ -17,8 +25,8 @@
 > `string` **text** <br>
 > `string[]` **amdDependencies** <br>
 > `FileReference[]` **referencedFiles** <br>
-> `Diagnostic[]` **syntacticErrors** <br>
-> `Diagnostic[]` **semanticErrors** <br>
+> [[<code>Diagnostic[]</code>|Interfaces#diagnostic]] **syntacticErrors** <br>
+> [[<code>Diagnostic[]</code>|Interfaces#diagnostic]] **semanticErrors** <br>
 > `boolean` **hasNoDefaultLib** <br>
 > `Node` **externalModuleIndicator** <br>
 > `number` **nodeCount** <br>
@@ -27,7 +35,7 @@
 > `boolean` **isOpen** <br>
 > `string` **version** <br>
 > `ScriptTarget` **languageVersion** <br>
-> `Map<string,string>` **identifiers** <br>
+> [[<code>Map<string>|Interfaces#map]] **identifiers** <br>
 > ###### getLineAndCharacterFromPosition(`number` postion)
 > &nbsp; &nbsp; **returns** { <br>
 > &nbsp; &nbsp; &nbsp; &nbsp; `number` **line** <br>
