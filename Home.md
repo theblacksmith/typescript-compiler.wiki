@@ -109,8 +109,8 @@ All Methods accept the following parameters:
 >    },
 >    // tscArgs
 >    '--module commonjs -t ES5 --out navy.js', 
->    // options
->    { fullTypeCheckMode: true },
+>    // options (DEPRECATED, will be removed in the next version)
+>    null,
 >    // onError
 >    function(e) { console.log(e) }
 > )
