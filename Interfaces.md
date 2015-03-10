@@ -19,9 +19,7 @@
     
 #### `CompilerOptions`
 
-> [DEPRECATED] `boolean` **fullTypeCheckMode** ` default: false `
-
-> **Note:** TypeScript tsc compiler doesn't allow it to be changed so we shouldn't either
+> `string` **defaultLibFilename** ` default: '' `
 
 #### `Diagnostic`
 
