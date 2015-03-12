@@ -71,7 +71,7 @@
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Local symbol declared by node (initialized by binding only for exported nodes)<br>
     
 #### `SourceFile`
-[`SourceFile`]: #sourcefile-interface
+[`SourceFile`]: #sourcefile
 
 > `string` **filename** <br>
 > `string` **text** <br>
