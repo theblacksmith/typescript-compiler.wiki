@@ -23,7 +23,7 @@
 
 #### `Diagnostic`
 
-> [[<code>SourceFile</code>|Interfaces#sourcefile-interface]] **file**<br>
+> [`SourceFile`] **file**<br>
 > `number` **start**<br>
 > `number` **length** <br>
 > `string` **messageText** <br>
@@ -71,6 +71,7 @@
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Local symbol declared by node (initialized by binding only for exported nodes)<br>
     
 #### `SourceFile`
+[`SourceFile`]: #sourcefile-interface
 
 > `string` **filename** <br>
 > `string` **text** <br>
